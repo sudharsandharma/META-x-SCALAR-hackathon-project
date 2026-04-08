@@ -1,0 +1,22 @@
+spec_version: "1"
+
+name: CodeReviewEnv
+version: "1.0.0"
+description: >
+  In-memory code review environment where an agent edits code,
+  runs tests, and submits fixes. Rewards are continuous in [0.0, 1.0].
+
+language: python
+runtime: "3.11"
+
+
+entrypoint: env.environment:CodeReviewEnvironment
+
+environment:
+  module: env.environment
+  class: CodeReviewEnvironment
+
+models:
+  observation: env.models.Observation
+  action: env.models.Action
+  reward: env.models.Reward

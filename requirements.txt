@@ -1,0 +1,6 @@
+pydantic>=2.5.0,<3
+openai>=1.30.0
+pytest>=7.4.0
+
+# Optional: install when you run `openenv validate` (PyPI package name may vary by release).
+# openenv>=0.1.0
